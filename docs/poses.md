@@ -1,4 +1,4 @@
-[← Back to README](../README.md) · [Español](es/poses.md)
+[← Back to README](../README.md) · [Español](es/poses.md) · [Français](fr/poses.md)
 
 # Living pets — poses and folders
 
